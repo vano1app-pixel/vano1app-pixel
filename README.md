@@ -1,21 +1,33 @@
 # Ayush Puri
 
-I build with AI and teach founders and small business owners to use it on real work. Based in Galway, Ireland.
+Building [Fat Cat](https://usefatcat.com), the AI companion you can just call. Galway, Ireland.
 
-## Work with me
+## Now
 
-The 1:1 workshop is **$295 USD for 60 minutes**. Bring one repeated business task. We build and test a reusable ChatGPT assistant together; you leave with its instructions, examples and a short handoff guide. The Gig is available to order on Fiverr.
+**Fat Cat** is a voice AI companion that rings you for a real conversation. It remembers the little things and sorts them into a visual memory tree. Twilio, ElevenLabs, Railway, Supabase.
 
-[Workshop details](https://ayush-puri-ai.vano1app.chatgpt.site/#workshop) · [Free starter lesson](https://ayush-puri-ai.vano1app.chatgpt.site/#lesson) · [Order on Fiverr](https://www.fiverr.com/vano_app/help-you-build-and-understand-a-custom-ai-assistant)
+**[VANO Podcast](https://open.spotify.com/show/033DSDTDi7S8VOd5mSBl0W)** — conversations with founders and builders.
 
-A self-paced course is in development. There is no paid course or checkout yet.
+## Selected builds
 
-## Selected work
-
-| Project | What I built |
+| Project | What it is |
 | --- | --- |
-| [AI video editor](https://github.com/vano1app-pixel/video-editor-) | A prototype that turns a brief and source footage into an edit plan and rendered video. |
-| [VANO](https://github.com/vano1app-pixel/usevano-main) | A household-help marketplace for Galway. |
-| Shrink | A native iOS app for compressing photos and PDFs. Source is private. |
+| [Larpy](https://github.com/vano1app-pixel/larpy) | SwiftUI iOS. Friends-only weekly accountability with proof, focus timers, app blocking and widgets. |
+| [Memory Passport](https://github.com/vano1app-pixel/memory-passport) | SwiftUI iOS visual memory map that carries your context between AI chats. Private by design. |
+| [Say It Back](https://github.com/vano1app-pixel/say-it-back) | Browser speak-out-loud language trainer. The mic lights each word green as it hears you. English, Spanish and French. |
+| [AI video editor](https://github.com/vano1app-pixel/video-editor-) | Turns footage and a brief into an edit plan, then renders with FFmpeg. |
+| [Gate](https://github.com/vano1app-pixel/gate) | Budgets, approvals and payment safety for AI agents. |
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ayush-puri-4b88b8357/)
+<p>
+  <img src="assets/larpy-home.png" alt="Larpy home screen" width="180" />
+  <img src="assets/mp-map.png" alt="Memory Passport visual memory map" width="180" />
+  <img src="assets/sayitback.png" alt="Say It Back language trainer" width="300" />
+</p>
+
+## Writing
+
+[ayushpuri55.substack.com](https://ayushpuri55.substack.com)
+
+## Links
+
+[usefatcat.com](https://usefatcat.com) · [LinkedIn](https://www.linkedin.com/in/ayush-puri-4b88b8357/)
