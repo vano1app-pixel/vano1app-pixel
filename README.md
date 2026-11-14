@@ -16,7 +16,7 @@ Building [Fat Cat](https://usefatcat.com), the AI companion you can just call. G
 | [Memory Passport](https://github.com/vano1app-pixel/memory-passport) | SwiftUI iOS visual memory map that carries your context between AI chats. Private by design. |
 | [Say It Back](https://github.com/vano1app-pixel/say-it-back) | Browser speak-out-loud language trainer. The mic lights each word green as it hears you. English, Spanish and French. |
 | [AI video editor](https://github.com/vano1app-pixel/video-editor-) | Turns footage and a brief into an edit plan, then renders with FFmpeg. |
-| [Gate](https://github.com/vano1app-pixel/gate) | Budgets, approvals and payment safety for AI agents. |
+| Gate (private) | Budgets, approvals and payment safety for AI agents. |
 
 <p>
   <img src="assets/larpy-home.png" alt="Larpy home screen" width="180" />
