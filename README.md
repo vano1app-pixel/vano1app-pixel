@@ -1,22 +1,19 @@
 # Ayush Puri
 
-Building [Fat Cat](https://usefatcat.com), the AI companion you can just call. Galway, Ireland.
+21, Galway. I launch products with AI tools, then I go and find the customers myself.
 
-## Now
+[Fat Cat](https://usefatcat.com) is the one I'm building now. You call it. It calls you back.
 
-**Fat Cat** is a voice AI companion that rings you for a real conversation. It remembers the little things and sorts them into a visual memory tree. Twilio, ElevenLabs, Railway, Supabase.
-
-**[VANO Podcast](https://open.spotify.com/show/033DSDTDi7S8VOd5mSBl0W)** — conversations with founders and builders.
-
-## Selected builds
+## Public code
 
 | Project | What it is |
 | --- | --- |
-| [Larpy](https://github.com/vano1app-pixel/larpy) | SwiftUI iOS. Friends-only weekly accountability with proof, focus timers, app blocking and widgets. |
-| [Memory Passport](https://github.com/vano1app-pixel/memory-passport) | SwiftUI iOS visual memory map that carries your context between AI chats. Private by design. |
-| [Say It Back](https://github.com/vano1app-pixel/say-it-back) | Browser speak-out-loud language trainer. The mic lights each word green as it hears you. English, Spanish and French. |
-| [AI video editor](https://github.com/vano1app-pixel/video-editor-) | Turns footage and a brief into an edit plan, then renders with FFmpeg. |
-| Gate (private) | Budgets, approvals and payment safety for AI agents. |
+| [Larpy](https://github.com/vano1app-pixel/larpy) | iPhone app for a weekly check-in with friends. Proof, a focus timer, app blocking, widgets. Ireland and the US. |
+| [Memory Passport](https://github.com/vano1app-pixel/memory-passport) | A visual memory map for iPhone. It carries your context between AI chats. |
+| [Say It Back](https://github.com/vano1app-pixel/say-it-back) | A browser language trainer. Speak the line, and each word lights green. English, Spanish, and French. |
+| [VANO](https://github.com/vano1app-pixel/usevano-main) | Same-day student help in Galway. |
+| [VANO outreach](https://github.com/vano1app-pixel/vano-outreach) | The outreach desk for VANO. |
+| [Video editor](https://github.com/vano1app-pixel/video-editor-) | Footage and a brief go in. An edit plan comes out, then FFmpeg renders it. |
 
 <p>
   <img src="assets/larpy-home.png" alt="Larpy home screen" width="180" />
@@ -24,10 +21,16 @@ Building [Fat Cat](https://usefatcat.com), the AI companion you can just call. G
   <img src="assets/sayitback.png" alt="Say It Back language trainer" width="300" />
 </p>
 
-## Writing
+## Private, on purpose
 
-[ayushpuri55.substack.com](https://ayushpuri55.substack.com)
+Fat Cat, Shrink, Tap STACK, and Egg Hunter stay private. Tap STACK is on the US App Store. Shrink is an on-device photo and PDF compressor. Egg Hunter is a walking game.
 
-## Links
+## App Store pages
 
-[usefatcat.com](https://usefatcat.com) · [LinkedIn](https://www.linkedin.com/in/ayush-puri-4b88b8357/)
+Each app has a small public repo with its support and privacy page.
+
+[Larpy](https://github.com/vano1app-pixel/larpy-support) · [STACK](https://github.com/vano1app-pixel/stack-support) · [Shrink](https://github.com/vano1app-pixel/shrink-support) · [Egg Hunter](https://github.com/vano1app-pixel/egg-hunter-support) · [Readframe](https://github.com/vano1app-pixel/readframe-support) · [RoadReady](https://github.com/vano1app-pixel/roadready-ireland-pages) · [Swatch](https://github.com/vano1app-pixel/swatch-support) · [QR Studio](https://github.com/vano1app-pixel/qrstudio-support) · [Dictate](https://github.com/vano1app-pixel/dictate-support) · [Scrub](https://github.com/vano1app-pixel/scrub-support) · [PDF Press](https://github.com/vano1app-pixel/pdfpress-support)
+
+## Elsewhere
+
+[VANO Podcast](https://open.spotify.com/show/033DSDTDi7S8VOd5mSBl0W) · [Writing](https://ayushpuri55.substack.com) · [ayushpuri.me](https://ayushpuri.me) · [LinkedIn](https://www.linkedin.com/in/ayushpuri-fatcat/) · [X](https://x.com/AyushPuri0)
